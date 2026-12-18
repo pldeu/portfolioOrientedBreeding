@@ -1,0 +1,95 @@
+{
+ "fixture": "simulation/fixtures/v3_maxmarket_fixture_100.csv",
+ "fixture_neg": "simulation/fixtures/fixture_neg20.csv",
+ "pairs": 117,
+ "pairs_neg": 20,
+ "conditions": [
+  "deterministic",
+  "breeding_sd0.05",
+  "planting_s0.5",
+  "both_s0.5_sd0.05"
+ ],
+ "rows": 468,
+ "rows_not_ok": 0,
+ "gate_a_fail_pairs": 0,
+ "gate_b_fail_pairs": 0,
+ "gate_c_fail_rows": 0,
+ "gate_d_fail_pairs": 0,
+ "gate_t_fail_pairs": 0,
+ "tie_changed_pairs": {
+  "BeatBest": 102,
+  "BeatBestS": 75,
+  "MaxMarket": 100
+ },
+ "gate_e_maxmarket_postcheck_flips": [
+  {
+   "pair_id": 62311,
+   "old_fallback": true,
+   "new_fallback": false,
+   "old_w_new": 0.0,
+   "new_w_new": 0.6864103875101506,
+   "new_status": "OPTIMAL"
+  },
+  {
+   "pair_id": 64386,
+   "old_fallback": true,
+   "new_fallback": false,
+   "old_w_new": 0.0,
+   "new_w_new": 0.6918760038368909,
+   "new_status": "OPTIMAL"
+  }
+ ],
+ "min_target_coord": 0.0,
+ "max_target_coord": 1.0,
+ "gate_e_comparisons": 640,
+ "gate_e_skipped_old_target_outside_box": 60,
+ "gate_e_fail_pairs": 0,
+ "gate_e_max_abs_diff_base_pob_clair": 1.1950690881334936e-08,
+ "gate_e_utility_diff_max_reported_only": {
+  "BeatBest": 0.0007943545939393948,
+  "BeatBestS": 0.00012643322224090148,
+  "MaxMarket": 0.41022932311476346
+ },
+ "gate_e_maxmarket_skipped_postcheck_fallback": 2,
+ "gate_e_own_objective_max_abs_diff": {
+  "BeatBest": 1.0369622878148022e-06,
+  "BeatBestS": 1.979470429125385e-06,
+  "MaxMarket": 9.800099997048228e-05
+ },
+ "gate_f_cases": 15,
+ "gate_f_fail": 0,
+ "gate_f_max_abs_z": 1.793827124266101,
+ "clair_batch_vs_scalar_max": 1.559863349598345e-14,
+ "mm_status_counts": {
+  "OPTIMAL": 100,
+  "OPTIMAL_STATUS_QUO": 17
+ },
+ "b_below_random_by_strategy": {
+  "BeatBest": {
+   "pairs": 80,
+   "max_gap": 0.3492792438723755
+  },
+  "BeatBestS": {
+   "pairs": 52,
+   "max_gap": 0.03935498371384627
+  },
+  "PoB": {
+   "pairs": 0,
+   "max_gap": 0.0
+  },
+  "MaxMarket": {
+   "pairs": 90,
+   "max_gap": 0.40854718538180645
+  }
+ },
+ "clair_gh_tol_max_by_condition": {
+  "deterministic": 0.0,
+  "breeding_sd0.05": 1.031522362152093e-06,
+  "planting_s0.5": 0.0,
+  "both_s0.5_sd0.05": 1.5543122344752192e-15
+ },
+ "gurobi_solves": 1024,
+ "random_n": 200,
+ "random_seed_rule": "SEED + pair_id",
+ "passed": true
+}

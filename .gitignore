@@ -1,0 +1,8 @@
+outputs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+simulation_appendix/out_*/
+simulation_appendix/tables/
+simulation_appendix/figures/
+simulation_appendix/*.log
